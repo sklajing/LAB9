@@ -1,2 +1,2 @@
-# NAME:
-# STUDENT ID:
+# NAME: นายศุภณัฐ กล้าจริง
+# STUDENT ID: 690610732
